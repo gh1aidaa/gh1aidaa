@@ -1,5 +1,5 @@
 
-# Hi, I'm Ghaidaa Algarni 👋
+# Hi, I'm Ghaidaa Algarni 
 
 Cybersecurity graduate from Umm Al-Qura University, interested in **SOC Operations, Cybersecurity Analysis, Vulnerability Management, and GRC**.
 
