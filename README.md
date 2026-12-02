@@ -1,64 +1,84 @@
 
-# Hi, I'm Ghaidaa Algarni 
+# Hi, I'm Ghaidaa Algarni 👋
 
-Cybersecurity graduate from Umm Al-Qura University, interested in **SOC Operations, Cybersecurity Analysis, Vulnerability Management, and GRC**.
+🎓 Cybersecurity Graduate | Umm Al-Qura University
 
-📫 [LinkedIn](https://www.linkedin.com/in/ghaidaa-algarni/) · [Email](mailto:gh1aidaa.s@gmail.com)
+I'm a Cybersecurity Graduate interested in **SOC Operations, Blue Team, Security Monitoring, Threat Detection, and Incident Response**.
 
-## Featured Projects
+Currently seeking entry-level opportunities in SOC and Cybersecurity Operations to apply my knowledge, strengthen my practical skills, and contribute to security teams.
 
-| Project | What it shows |
-|---|---|
-| [Secure File Exchange](https://github.com/gh1aidaa/secure-file-exchange) | Secure file sharing using AES-256-GCM, RSA-OAEP/PSS, replay protection, and key rotation. Includes anomaly detection, 18 test scenarios, evaluation scripts, and a research paper. |
-| [Splunk Cybersecurity](https://github.com/gh1aidaa/Splunk-Cybersecurity) | Introductory SIEM lab featuring sample security logs, SPL queries for brute-force detection and administrative logins, and a dashboard. |
-| [Network Security Lab](https://github.com/gh1aidaa/Network-Security-Lab) | Three-VM Ubuntu lab covering SSH/SCP, firewall configuration, and Wireshark traffic analysis. |
-| [SIB Enterprise Cybersecurity Program](https://github.com/gh1aidaa/SIB-Enterprise-Cybersecurity-Program) | Academic GRC project simulating a banking environment, aligned with NIST CSF 2.0, SAMA CSF, PDPL, and PCI DSS. |
-| [CyberSatDetect](https://github.com/gh1aidaa/CyberSatDetect-Showcase) | Hybrid LSTM-GRU model for satellite telemetry anomaly detection using NASA and ESA datasets, with 96% detection accuracy, RBAC, and audit logging. [Live Demo](https://cybersatdetect.onrender.com). Source code is private. |
+---
 
-## Other Academic Work
+## 🚀 Featured Projects
 
-- [CTF Writeups](https://github.com/gh1aidaa/Penetration-Testing-CTF-Writeups)
-- [MITRE ATT&CK – Lateral Movement](https://github.com/gh1aidaa/MITRE-ATTACK-Lateral-Movement)
-- [Digital Forensics – Chain of Custody](https://github.com/gh1aidaa/Digital-Forensics-Chain-of-Custody)
-- [Secure Web Application](https://github.com/gh1aidaa/Secure-Web-Application)
-- [Exploit Development](https://github.com/gh1aidaa/Exploit-Development)
+### 🔹 Splunk Cybersecurity
+Introductory SIEM lab focused on security log analysis, SPL queries, brute-force detection, administrative login monitoring, and security dashboards.
 
-## Technical Skills & Tools
+### 🔹 Secure File Exchange
+A secure file-sharing system implementing AES-256-GCM encryption, RSA-OAEP key wrapping, RSA-PSS digital signatures, replay protection, and intelligent threat detection.
 
-- **Security Operations:** SOC Monitoring, Incident Detection, Incident Analysis, Incident Response
-- **Vulnerability Management:** Qualys VMDR, Vulnerability Assessment, Remediation Tracking
-- **GRC:** Risk Assessment, Risk Registers, NCA ECC, NIST CSF, SAMA CSF
-- **Security Tools:** Splunk, Qualys VMDR, Fortinet, Wireshark, Nmap, Burp Suite
-- **Programming & Technologies:** Python, Linux, FastAPI, TensorFlow, scikit-learn
+### 🔹 NebulaSec
+A hybrid LSTM-GRU model for satellite telemetry anomaly detection using NASA and ESA datasets. Built with FastAPI and includes authentication, role-based access control, and audit logging.
 
-## Professional Experience
+### 🔹 Network Security Lab
+A three-VM Ubuntu lab covering SSH/SCP, firewall configuration, and network traffic analysis using Wireshark.
 
-**Cybersecurity Cooperative Trainee – Ministry of Health**  
+### 🔹 SIB Enterprise Cybersecurity Program
+An academic cybersecurity governance project simulating a banking environment, aligned with NIST CSF 2.0, SAMA CSF, PDPL, and PCI DSS.
+
+---
+
+## 🛠️ Technical Skills & Tools
+
+- **SOC & Blue Team:** Security Monitoring, Alert Analysis, Incident Detection, Incident Response
+- **SIEM & Log Analysis:** Splunk, SPL, Security Log Analysis
+- **Network Security:** Wireshark, Nmap, Firewall Configuration
+- **Security Tools:** Fortinet, Qualys VMDR, Burp Suite
+- **Frameworks:** NCA ECC, NIST CSF, SAMA CSF
+- **Programming:** Python, Linux, FastAPI
+
+---
+
+## 💼 Professional Experience
+
+**Cybersecurity Cooperative Trainee | Ministry of Health**
+
 April 2025 – August 2025
 
 - Monitored and analyzed security events within SOC operations.
 - Assisted with security alert investigation, incident detection, escalation, and response.
-- Conducted vulnerability assessments across 100+ systems.
+- Conducted vulnerability assessments across 100+ systems using Qualys VMDR.
 - Contributed to GRC activities, risk assessments, and NCA ECC compliance.
 - Participated in penetration testing and security remediation activities.
 
-## Certifications
+---
 
-- **Fortinet Certified Associate in Cybersecurity (FCA)** – Fortinet | July 2026
-- **Qualys Certified Specialist – VMDR** – Qualys | July 2025
-- **Cybersecurity Incident Response** – Misk Skills | March 2026
-- **Oracle Cloud Infrastructure Foundations Associate** – Oracle | March 2026
-- **Splunk Fundamentals (SIEM)** – Splunk | January 2026
-- **Cisco Network Defense** – Cisco Networking Academy | April 2025
+## 📜 Certifications
 
-## Leadership & Activities
+- Fortinet Certified Associate in Cybersecurity (FCA) – Fortinet | July 2026
+- Qualys Certified Specialist – VMDR | July 2025
+- Cybersecurity Incident Response – Misk Skills | March 2026
+- Oracle Cloud Infrastructure Foundations Associate | March 2026
+- Splunk Fundamentals (SIEM) | January 2026
+- Cisco Network Defense | April 2025
 
-**Head of Scientific Committee – Cyber Security Team**  
+---
+
+## 🏆 Leadership & Activities
+
+**Head of Scientific Committee – Cyber Security Team**
+
 Computer Club, Umm Al-Qura University
 
-- Led a team of 10+ members.
 - Organized CTF competitions, ethical hacking bootcamps, and GRC workshops.
 - Delivered a penetration testing bootcamp covering SQL Injection, XSS, Nmap, and Metasploit.
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL](#)
+- Email: [Add your professional email](#)
 
 ---
 
