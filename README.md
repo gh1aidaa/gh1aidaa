@@ -1,6 +1,6 @@
 # Ghaidaa Algarni
 
-I graduated from Umm Al-Qura University in June 2026 with a bachelor's degree in cybersecurity and an academic standing of Excellent with Honors. I am pursuing entry-level SOC and Blue Team roles in Saudi Arabia, with a focus on security monitoring, threat detection, alert triage, and incident response.
+I graduated from Umm Al-Qura University in June 2026 with a bachelor’s degree in cybersecurity (Excellent with Honors). I’m seeking entry-level SOC Analyst roles in Saudi Arabia, with a particular interest in alert triage.
 
 ## Selected Projects
 
